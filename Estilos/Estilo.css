@@ -1,0 +1,66 @@
+body{
+    background-color: aquamarine;
+}
+
+header{ 
+    background-color: blue;
+    height: 250px;
+    display: flex;
+}
+
+.imgdivencabezado{
+    background-color: azure;
+    width: 40%;
+    height: 100%;
+}
+
+.txtdivencabezado{
+    background-color: rgba(2, 27, 253, 0.788);
+    width: 80%;
+    height: 100%;
+}
+nav{
+    background-color: blueviolet;
+    height: 50px;
+
+}
+
+.h1titulo{
+    text-align: center;
+    font-size: 4rem;
+}
+
+.txtproyecto{
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+.carruselmain{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#carouselExampleCaptions{
+    display: flex;
+    width: 100%;
+    max-width: 1000px;
+}
+
+.carousel-inner{
+    height: 100%;
+    border-radius: 20px;
+}
+
+.carousel-item{
+    height: 100%;
+}
+
+p{
+    text-align: justify;
+}
+
+.txtpie{
+    text-align: center;
+}
